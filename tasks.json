@@ -1,0 +1,23 @@
+{
+  "tasks": [
+    {
+      "id": 1,
+      "title": "Complete project documentation",
+      "description": "Write comprehensive README",
+      "status": "pending",
+      "priority": "medium",
+      "created_at": "2026-01-21T23:17:03.880131",
+      "updated_at": "2026-01-21T23:29:46.615724"
+    },
+    {
+      "id": 2,
+      "title": "Fix bug in login",
+      "description": "Updated description",
+      "status": "in-progress",
+      "priority": "medium",
+      "created_at": "2026-01-21T23:17:03.880311",
+      "updated_at": "2026-01-21T23:17:03.889262"
+    }
+  ],
+  "next_id": 4
+}
